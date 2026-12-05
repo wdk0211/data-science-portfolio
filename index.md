@@ -25,6 +25,8 @@ I helped align the housing-price and resident-earnings series by quarter and che
 
 *Source: Macao Statistics and Census Service (DSEC). Analysis and visualization: Team 04. Values are in log percentage points.*
 
+**How to read the heatmap.** Each cell shows the change from the previous quarter in log percentage points, calculated as 100 × ln(current index / previous index). The 29.1% decline below is the percentage change from the 2018 Q3 peak to 2025 Q4.
+
 The heatmap shows negative price changes in all four quarters of 2022 and 2024. The blank opening quarter has no previous observation to compare with. As an audit example, 2013 Q2 shows **+8.4 log percentage points**. In a separate comparison, the price index fell **29.1%** from its observed 2018 Q3 peak to 2025 Q4, while median monthly earnings were **MOP 20,000** at both endpoints.
 
 ### Limitation
